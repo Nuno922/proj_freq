@@ -18,7 +18,7 @@ test('1. Deve validar corretamente um item com dados válidos', () => {
 // 2. Caso de limite inferior (nome com 3 caracteres e quantidade 1)
 test('2. Deve aceitar valores exatos nos limites mínimos (3 chars, qtd 1)', () => {
   const res = validarItem('Hub', 1);
-  assert.equal(res.valido, false);
+  assert.equal(res.valido, true);
 });
 
 // 3. Caso de limite superior (nome com 50 caracteres e quantidade 100)
