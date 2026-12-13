@@ -1,0 +1,15 @@
+services:
+  web:
+    image: ${IMAGE_NAME:-ghcr.io/Nuno922/proj_freq/projeto-dosi}:${IMAGE_TAG:-latest}
+    container_name: ${CONTAINER_NAME:-projeto-dosi-app}
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-3001}:3001"
+    volumes:
+      - "${DATA_PATH:-./data}:/app/data"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:3001/versao.json"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

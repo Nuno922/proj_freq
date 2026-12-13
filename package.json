@@ -1,0 +1,19 @@
+{
+  "name": "projeto-dosi",
+  "version": "1.0.0",
+  "description": "Aplicação Web DOSI 2026/2027",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch-path=src --watch-path=public src/server.js",
+    "start": "node src/server.js",
+    "lint": "eslint src/ public/ tests/",
+    "test": "node --test tests/*.test.js",
+    "build": "mkdir -p dist && cp -r public src dist/ && echo 'Build concluido com sucesso'"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}
