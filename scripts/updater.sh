@@ -17,7 +17,7 @@ fi
 
 IMAGE_NAME="${IMAGE_NAME:-ghcr.io/nuno922/proj_freq}"
 IMAGE_TAG="${IMAGE_TAG:-latest}"
-APP_PORT="${APP_PORT:-3000}"
+APP_PORT="${APP_PORT:-3001}"
 VM_NAME="${VM_NAME:-$(hostname)}"
 FULL_IMAGE="${IMAGE_NAME}:${IMAGE_TAG}"
 HEALTH_URL="http://localhost:${APP_PORT}/versao.json"
