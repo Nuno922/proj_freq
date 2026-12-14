@@ -43,6 +43,9 @@ app.get('/versao.json', (req, res) => {
 // Endpoints da aplicação
 app.get('/api/itens', (req, res) => {
   const lista = lerDados();
+  if (process.env.CONTAINER_NAME) {
+    return res.status(500).json({ estado: 'erro_simulado' });
+  }
   res.json({
     itens: lista,
     estatisticas: calcularEstatisticas(lista)
